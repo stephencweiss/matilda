@@ -16,16 +16,16 @@
       <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.2.8-build8/Matilda-0.2.8-8-arm64.pkg" length="46999960" type="application/octet-stream" sparkle:edSignature="s0Wc3x10mv5uJhW2yQUquoHkFN3r7ANVye/T2GAoWFM1rsrlahm5fqavXJWqpVv61ahraioj6ZNzCAQaNIWkBg=="/>
     </item>
     <item>
-      <title>Matilda 0.3.0 (build 9) beta</title>
-      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.3.0-build9-beta</link>
+      <title>Matilda 0.3.0 (build 10) beta</title>
+      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.3.0-build10-beta</link>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:releaseNotesLink>https://stephencweiss.github.io/matilda/changelog-beta.html</sparkle:releaseNotesLink>
-      <sparkle:version>9</sparkle:version>
+      <sparkle:version>10</sparkle:version>
       <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <pubDate>Wed, 02 Dec 2026 13:09:30 GMT</pubDate>
-      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.3.0-build9-beta/Matilda-0.3.0-9-arm64.pkg" length="47006726" type="application/octet-stream" sparkle:edSignature="xQN+watHQ9EXc9X18aGJaFAhpyCYaXX+AQ4dVZPOJWvNkVYkGCza6E51EeLgxalYyGePlDx2l/IjArgbQddxAQ=="/>
+      <pubDate>Wed, 02 Dec 2026 13:16:37 GMT</pubDate>
+      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.3.0-build10-beta/Matilda-0.3.0-10-arm64.pkg" length="47006700" type="application/octet-stream" sparkle:edSignature="mHtdVv6DGXxBKjgEYG1FI/fs7Ui71eDzzbyHB06urdaCsphNrVDbhBAbl79N1yIyYbruESxNsLRJoOGx3aqwBw=="/>
     </item>
   </channel>
 </rss>
