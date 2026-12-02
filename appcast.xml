@@ -6,26 +6,15 @@
     <description>Matilda updates</description>
     <language>en</language>
     <item>
-      <title>Matilda 0.2.8 (build 8)</title>
-      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.2.8-build8</link>
-      <sparkle:version>8</sparkle:version>
-      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
-      <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <pubDate>Wed, 25 Nov 2026 13:01:34 GMT</pubDate>
-      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.2.8-build8/Matilda-0.2.8-8-arm64.pkg" length="46999960" type="application/octet-stream" sparkle:edSignature="s0Wc3x10mv5uJhW2yQUquoHkFN3r7ANVye/T2GAoWFM1rsrlahm5fqavXJWqpVv61ahraioj6ZNzCAQaNIWkBg=="/>
-    </item>
-    <item>
-      <title>Matilda 0.3.0 (build 10) beta</title>
-      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.3.0-build10-beta</link>
-      <sparkle:channel>beta</sparkle:channel>
-      <sparkle:releaseNotesLink>https://stephencweiss.github.io/matilda/changelog-beta.html</sparkle:releaseNotesLink>
-      <sparkle:version>10</sparkle:version>
+      <title>Matilda 0.3.0 (build 11)</title>
+      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.3.0-build11</link>
+      <sparkle:releaseNotesLink>https://stephencweiss.github.io/matilda/changelog.html</sparkle:releaseNotesLink>
+      <sparkle:version>11</sparkle:version>
       <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <pubDate>Wed, 02 Dec 2026 13:16:37 GMT</pubDate>
-      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.3.0-build10-beta/Matilda-0.3.0-10-arm64.pkg" length="47006700" type="application/octet-stream" sparkle:edSignature="mHtdVv6DGXxBKjgEYG1FI/fs7Ui71eDzzbyHB06urdaCsphNrVDbhBAbl79N1yIyYbruESxNsLRJoOGx3aqwBw=="/>
+      <pubDate>Wed, 02 Dec 2026 15:51:53 GMT</pubDate>
+      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.3.0-build11/Matilda-0.3.0-11-arm64.pkg" length="47006847" type="application/octet-stream" sparkle:edSignature="KmidFLbqfmPYnMX5BwTpQNNMyL4ietlxPQfEBDvTH7yyNpe0dWsmXbpribD/wWWx1T9Xx8g/zpT0V7wSY3arBQ=="/>
     </item>
   </channel>
 </rss>
