@@ -17,16 +17,16 @@
       <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.3.0-build11/Matilda-0.3.0-11-arm64.pkg" length="47006847" type="application/octet-stream" sparkle:edSignature="KmidFLbqfmPYnMX5BwTpQNNMyL4ietlxPQfEBDvTH7yyNpe0dWsmXbpribD/wWWx1T9Xx8g/zpT0V7wSY3arBQ=="/>
     </item>
     <item>
-      <title>Matilda 0.4.0 (build 12) beta</title>
-      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.4.0-build12-beta</link>
+      <title>Matilda 0.5.0 (build 13) beta</title>
+      <link>https://github.com/stephencweiss/matilda/releases/tag/v0.5.0-build13-beta</link>
       <sparkle:channel>beta</sparkle:channel>
       <sparkle:releaseNotesLink>https://stephencweiss.github.io/matilda/changelog-beta.html</sparkle:releaseNotesLink>
-      <sparkle:version>12</sparkle:version>
-      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <pubDate>Sat, 12 Dec 2026 18:54:07 GMT</pubDate>
-      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.4.0-build12-beta/Matilda-0.4.0-12-arm64.pkg" length="47019147" type="application/octet-stream" sparkle:edSignature="lHyzhIORALwpX0HIzdpi8djhfywLOk5mEZoSZuP0hX8x0iwMDGuTW4FC0bQNcc2SgsIz0XhXrutgO8vUeCB8CA=="/>
+      <pubDate>Wed, 23 Dec 2026 15:52:15 GMT</pubDate>
+      <enclosure url="https://github.com/stephencweiss/matilda/releases/download/v0.5.0-build13-beta/Matilda-0.5.0-13-arm64.pkg" length="47025937" type="application/octet-stream" sparkle:edSignature="WXaMwdF4hS5pwNClxsU7YAJpQrcV8cpWRTSmDuacG646CtN7ToMdEljGtnge6sJFFV7SwvCh+07/1nI3VfjNAw=="/>
     </item>
   </channel>
 </rss>
